@@ -20,7 +20,7 @@ export const PRODUCT = {
   name: 'eClaimPilot',
   url: SITE.product, // leave empty to hide the "Learn more" button
   demo: 'https://calendar.app.google/HnHyBBLnUB5Htd9H7', // "Book a demo" button; leave empty to hide
-  demoEmbed: '', // Google Calendar appointment "Website embed" URL — shows the calendar inside senthilmuthiah.com/demo
+  demoEmbed: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ23jUXsvTUVhSxX4oQjj271dyezzMGWSa5abGf_5Fqp-_rRtKb3WxY8hzqm4WdlCZVv5t71b1RP?gv=true', // Google Calendar appointment "Website embed" URL — shows the calendar inside senthilmuthiah.com/demo
   summary:
     'A revenue cycle management platform for US medical billing companies — claim submission (837), payment posting (835), real-time eligibility and denial management in one place.',
   status: 'Ready to use today. Book a 30-minute demo and I will walk you through it myself.',
