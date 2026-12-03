@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, PRODUCT } from '../site.config.js';
+
+const covers = [
+  { name: 'Claims (837)', text: 'Create claims, send them to the clearinghouse and track rejections.' },
+  { name: 'Payment posting (835)', text: 'Post ERA payments, adjustments and patient balances.' },
+  { name: 'Eligibility (270/271)', text: 'Check a patient’s coverage in real time before the visit.' },
+  { name: 'Denials and A/R follow-up', text: 'See what is unpaid, why, and who on your team is working on it.' },
+];
+---
+<BaseLayout title={`Book an ${PRODUCT.name} demo — ${SITE.name}`} description={`Book a free 30-minute demo of ${PRODUCT.name}, an RCM platform for US medical billing companies.`}>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="kicker">{PRODUCT.name} · free 30-minute demo</p>
+      <h1 class="display">See {PRODUCT.name} on a live call.</h1>
+      <p class="lede">{PRODUCT.summary} Pick a time below and I will walk you through it myself, around the way your billing team works today.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href={PRODUCT.demo} target="_blank" rel="noopener">Book a demo</a>
+        {PRODUCT.url && <a class="btn btn-text" href={PRODUCT.url} target="_blank" rel="noopener">See {PRODUCT.name} →</a>}
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="covers-title" style="padding-top: 0;">
+      <div class="section-head">
+        <h2 id="covers-title" class="h2">What we'll cover</h2>
+      </div>
+      <div class="systems">
+        {covers.map((c) => (
+          <div class="system">
+            <h3>{c.name}</h3>
+            <p>{c.text}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {PRODUCT.demoEmbed && (
+      <section class="section" aria-labelledby="book-title" style="padding-top: 0;">
+        <div class="section-head">
+          <h2 id="book-title" class="h2">Pick a time</h2>
+        </div>
+        <iframe src={PRODUCT.demoEmbed} title={`Book an ${PRODUCT.name} demo`} style="border:0; width:100%; height:700px; border-radius:12px;" loading="lazy"></iframe>
+      </section>
+    )}
+
+    <p style="padding-bottom: 64px; color: var(--muted);">
+      Prefer email? Write to <a href={`mailto:${SITE.email}?subject=${encodeURIComponent(`${PRODUCT.name} demo`)}`} style="color: var(--accent); font-weight: 700;">{SITE.email}</a>.
+    </p>
+  </div>
+</BaseLayout>
