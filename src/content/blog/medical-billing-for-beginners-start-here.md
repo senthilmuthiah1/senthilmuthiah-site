@@ -29,6 +29,10 @@ Each lesson:
 
 Start at lesson 1, and go at your own pace.
 
+<aside class="post-promo">
+<strong>Run a medical billing company?</strong> I also built <a href="https://eclaimpilot.com/" target="_blank" rel="noopener">eClaimPilot</a>, an RCM platform for billing companies — claims (837), payment posting (835), eligibility and denial management in one place. It's ready to use today. <a href="https://calendar.app.google/HnHyBBLnUB5Htd9H7" target="_blank" rel="noopener">Book a 30-minute demo →</a>
+</aside>
+
 ## Part 1 — Insurance and the patient's visit
 
 1. [US Health Insurance Basics](/blog/health-insurance-basics/) — premium, deductible, copay, in-network, the insurance card
@@ -79,6 +83,6 @@ Start at lesson 1, and go at your own pace.
 
 - My **older articles** — including detailed X12 EDI examples — are still on my original blog, [emrpms.blogspot.com](https://emrpms.blogspot.com/).
 - I offer **training** in medical billing and X12 EDI, for individuals and teams.
-- I build and fix **billing software**, including [eClaimPilot](https://eclaimpilot.com/).
+- I built **[eClaimPilot](https://eclaimpilot.com/)**, an RCM platform for medical billing companies — ready to use today. [Book a demo](https://calendar.app.google/HnHyBBLnUB5Htd9H7).
 
 *Questions about any lesson, or interested in training? [Get in touch](/#contact).*
