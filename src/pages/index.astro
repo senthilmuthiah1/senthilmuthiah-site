@@ -15,7 +15,7 @@ const systems = [
 ];
 
 const career = [
-  { when: '2013 – now', role: 'Independent consultant and product developer', where: 'EMR, PMS, LIS and RCM projects; building eClaimPilot' },
+  { when: '2013 – now', role: 'Independent consultant and product developer', where: 'EMR, PMS, LIS and RCM projects; creator of eClaimPilot' },
   { when: '2010 – 2013', role: 'Senior Business Analyst / Product Owner', where: 'e-Cosmos Solutions, Bengaluru — EDI 5010, Meaningful Use Stage 1, a full practice management system' },
   { when: '2005 – 2010', role: 'Senior Programmer to Chief Technical Officer', where: 'Koni Ameri Tech Services, Chennai — MedAZ Billing Tool, HL7 lab interfaces, CCHIT and Surescripts certification' },
   { when: '1996 – 2004', role: 'Programmer and faculty', where: 'Software development and teaching before moving into US healthcare' },
@@ -53,7 +53,7 @@ const services = [
       <div class="facts">
         <div class="fact"><strong>{SITE.years}+</strong><span>years in US healthcare IT</span></div>
         <div class="fact"><strong>EMR, PMS, LIS</strong><span>and billing / RCM</span></div>
-        <div class="fact"><strong>eClaimPilot</strong><span>my RCM platform</span></div>
+        <div class="fact"><strong>eClaimPilot</strong><span>my RCM platform — live now</span></div>
         <div class="fact"><strong>Since 1996</strong><span>writing software</span></div>
       </div>
     </section>
@@ -75,7 +75,7 @@ const services = [
 
     <section id="building" class="section" aria-labelledby="building-title" style="padding-top: 0;">
       <div class="section-head">
-        <h2 id="building-title" class="h2">What I'm building</h2>
+        <h2 id="building-title" class="h2">My RCM platform</h2>
       </div>
       <div class="product">
         <div class="product-text">
@@ -85,8 +85,9 @@ const services = [
           <p class="product-status">{PRODUCT.status}</p>
         </div>
         <div class="actions product-actions">
-          {PRODUCT.url && <a class="btn btn-primary" href={PRODUCT.url} target="_blank" rel="noopener">Learn more →</a>}
-          <a class={PRODUCT.url ? 'btn btn-text' : 'btn btn-primary'} href={`mailto:${SITE.email}?subject=${encodeURIComponent(PRODUCT.name)}`}>Talk to me</a>
+          {PRODUCT.demo && <a class="btn btn-primary" href={PRODUCT.demo} target="_blank" rel="noopener">Book a demo</a>}
+          {PRODUCT.url && <a class={PRODUCT.demo ? 'btn btn-text' : 'btn btn-primary'} href={PRODUCT.url} target="_blank" rel="noopener">See {PRODUCT.name} →</a>}
+          <a class="btn btn-text" href={`mailto:${SITE.email}?subject=${encodeURIComponent(PRODUCT.name)}`}>Email me</a>
         </div>
       </div>
     </section>
@@ -117,7 +118,7 @@ const services = [
       <div class="services-intro">
         <h2 id="services-title" class="h2">How I can help</h2>
         <p>I work with healthcare software companies, RCM billing companies and in-house development teams, on the functional side and the technical side.</p>
-        <p>You can also use eClaimPilot, my own RCM platform.</p>
+        <p>Run a billing company? <a href={PRODUCT.url} target="_blank" rel="noopener">eClaimPilot</a>, my own RCM platform, is ready to use today.</p>
         <div class="actions" style="padding-top: 8px;"><a class="btn btn-primary" href={`mailto:${SITE.email}?subject=${encodeURIComponent('Project enquiry')}`}>Discuss your project</a></div>
       </div>
       <ul class="services-list">

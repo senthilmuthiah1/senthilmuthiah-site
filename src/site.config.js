@@ -15,14 +15,15 @@ export const SITE = {
   photo: '/images/senthil.jpg', // e.g. '/images/senthil.jpg' — leave empty to show a placeholder
 };
 
-// eClaimPilot — shown on the home page ("What I'm building") and under every blog post.
+// eClaimPilot — shown on the home page ("My RCM platform") and under every blog post.
 export const PRODUCT = {
   name: 'eClaimPilot',
   url: SITE.product, // leave empty to hide the "Learn more" button
+  demo: 'https://calendar.app.google/HnHyBBLnUB5Htd9H7', // "Book a demo" button; leave empty to hide
   summary:
     'A revenue cycle management platform for US medical billing companies — claim submission (837), payment posting (835), real-time eligibility and denial management in one place.',
-  status: 'Now onboarding early billing companies.',
+  status: 'Ready to use today. Book a 30-minute demo and I will walk you through it myself.',
   blogFooter:
-    "I'm building eClaimPilot, an RCM platform for medical billing companies. If the problems in this post sound familiar,",
-  blogFooterLink: "let's talk.",
+    "I built eClaimPilot, an RCM platform for medical billing companies — and it's ready to use today. If the problems in this post sound familiar,",
+  blogFooterLink: "book a demo.",
 };

@@ -72,7 +72,7 @@ const faqLd = post.data.faq.length ? {
       </section>
     )}
     <aside class="post-promo">
-      {PRODUCT.blogFooter} <a href={`mailto:${SITE.email}?subject=${encodeURIComponent(`${PRODUCT.name} — ${post.data.title}`)}`}>{PRODUCT.blogFooterLink}</a>
+      {PRODUCT.blogFooter} <a href={PRODUCT.demo || `mailto:${SITE.email}?subject=${encodeURIComponent(`${PRODUCT.name} — ${post.data.title}`)}`} target={PRODUCT.demo ? '_blank' : undefined} rel={PRODUCT.demo ? 'noopener' : undefined}>{PRODUCT.blogFooterLink}</a>
       {PRODUCT.url && <> <a href={PRODUCT.url} target="_blank" rel="noopener">See {PRODUCT.name} →</a></>}
     </aside>
     <aside class="author-box" aria-label="About the author">
