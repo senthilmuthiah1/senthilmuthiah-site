@@ -155,4 +155,4 @@ Having an NPI doesn't mean an insurance company will pay. Before billing an insu
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [What Is a Clearinghouse?](/blog/what-is-a-clearinghouse/) — the post office for medical claims
 
-*Setting up providers, NPIs and payer-specific IDs correctly is the foundation of clean claims. Need help with yours, or training for your team? [Get in touch](/#contact).*
+*Setting up providers, NPIs and payer-specific IDs correctly is the foundation of clean claims. Need help with yours? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

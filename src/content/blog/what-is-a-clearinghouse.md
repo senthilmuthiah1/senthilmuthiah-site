@@ -239,4 +239,4 @@ Other well-known clearinghouses include **Availity**, **Office Ally** and **Clai
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [Rejected vs Denied Claims: What's the Difference?](/blog/rejection-vs-denial/)
 
-*Connecting billing software to clearinghouses — and making sense of every reply that comes back — is a big part of my work. Need help with yours, or training for your team? [Get in touch](/#contact).*
+*Connecting billing software to clearinghouses — and making sense of every reply that comes back — is a big part of my work. Need help with yours? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

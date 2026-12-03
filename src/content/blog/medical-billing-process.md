@@ -146,4 +146,4 @@ That's why good billing software checks the insurance automatically, before the 
 - [Types of US health insurance](/blog/types-of-health-insurance/) — HMO, PPO, Medicare, Medicaid and more
 - **Previous:** [A Patient's Visit, Step by Step](/blog/patient-visit-step-by-step/)
 
-*New to US healthcare and want to learn medical billing or EDI properly? Or building billing into your own software? [Get in touch](/#contact) — I offer beginner-friendly training and consulting.*
+*Building billing into your own software? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

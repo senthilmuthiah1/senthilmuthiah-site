@@ -172,4 +172,4 @@ If the insurance is **not active**, tell the patient before the visit. They can 
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [Billing Entities: Who's Who on a Claim](/blog/billing-entities/) — rendering, referring and billing providers
 
-*Training a new front-desk or billing team, or adding automatic eligibility checks to your software? [Get in touch](/#contact) — I offer beginner-friendly training and consulting.*
+*Adding real-time eligibility checks (270/271) to your software? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

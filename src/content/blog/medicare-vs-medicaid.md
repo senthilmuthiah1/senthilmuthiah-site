@@ -253,4 +253,4 @@ Medicare can often send the claim on to Medicaid **automatically** after it pays
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [Primary, Secondary and Tertiary Insurance](/blog/primary-secondary-tertiary-insurance/) — who pays first
 
-*Training a team that bills Medicare and Medicaid, or building payer rules into your software? [Get in touch](/#contact) — I offer beginner-friendly training and consulting.*
+*Building Medicare and Medicaid payer rules into your software? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

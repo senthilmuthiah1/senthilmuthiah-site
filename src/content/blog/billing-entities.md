@@ -171,4 +171,4 @@ Each entity has its own place on the claim form, and each needs the provider's *
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [ICD-10, CPT and HCPCS](/blog/icd-10-cpt-hcpcs-codes/) — medical codes explained
 
-*Setting up providers, locations and billing entities correctly is one of the first things I look at in any billing system. Need help with yours, or training for your team? [Get in touch](/#contact).*
+*Setting up providers, locations and billing entities correctly is one of the first things I look at in any billing system. Need help with yours? [Get in touch](/#contact).*

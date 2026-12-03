@@ -162,4 +162,4 @@ When a patient is **admitted to a hospital** and has surgery, the hospital's cla
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [CPT Modifiers Explained](/blog/cpt-modifiers/) — small add-ons that change the meaning of a code
 
-*Building code checks into your billing software, or training new coders and billers? [Get in touch](/#contact) — I offer beginner-friendly training and consulting.*
+*Building code checks into your billing software? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

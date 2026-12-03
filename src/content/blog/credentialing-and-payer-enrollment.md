@@ -223,4 +223,4 @@ And any **change** — a new address, a new location, joining a different group 
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Related:** [NPI, Tax ID and Other Provider Numbers](/blog/npi-tax-id-provider-numbers/) and [Rejected vs Denied Claims](/blog/rejection-vs-denial/)
 
-*Setting up providers, payers and enrollment tracking correctly saves months of denied claims. Need help with yours, or training for your team? [Get in touch](/#contact).*
+*Setting up providers, payers and enrollment tracking correctly saves months of denied claims. Need help with yours? [Get in touch](/#contact).*

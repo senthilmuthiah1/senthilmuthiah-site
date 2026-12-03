@@ -215,4 +215,4 @@ Most insurers now send ERAs, and most clinics use them — it's faster and avoid
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [In-Network vs Out-of-Network](/blog/in-network-vs-out-of-network/)
 
-*Reading EOBs quickly and accurately is a core billing skill — and one of the first things I teach new billers. Need training for your team? [Get in touch](/#contact).*
+*Reading EOBs — and their electronic version, the 835 — is at the heart of payment posting. Need 835 posting built or fixed in your billing system? [Get in touch](/#contact).*

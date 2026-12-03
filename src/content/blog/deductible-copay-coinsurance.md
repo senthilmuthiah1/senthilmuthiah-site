@@ -220,4 +220,4 @@ There are proper exceptions — for example, genuine **financial hardship**. The
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [How to Read an EOB](/blog/how-to-read-an-eob/)
 
-*Getting patient balances right — and collecting them at the visit — makes a big difference to a clinic's cash flow. Need help with yours, or training for your team? [Get in touch](/#contact).*
+*Getting patient balances right — and collecting them at the visit — makes a big difference to a clinic's cash flow. Need help with yours? [Get in touch](/#contact).*

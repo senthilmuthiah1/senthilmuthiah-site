@@ -138,4 +138,4 @@ For patients, this means faster access to their own results and notes. For devel
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [Credentialing and Payer Enrollment](/blog/credentialing-and-payer-enrollment/)
 
-*I've built EMR, PMS, LIS and billing systems — including HL7 lab interfaces and ePrescribing. Need help connecting your systems, or training for your team? [Get in touch](/#contact).*
+*I've built EMR, PMS, LIS and billing systems — including HL7 lab interfaces and ePrescribing. Need help connecting your systems? [Get in touch](/#contact).*

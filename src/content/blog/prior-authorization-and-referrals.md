@@ -162,4 +162,4 @@ Sometimes a patient needs **both**: a referral to see the specialist, and a prio
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [NPI, Tax ID and Other Provider Numbers](/blog/npi-tax-id-provider-numbers/)
 
-*Training a front-desk or authorization team, or tracking authorizations in your software? [Get in touch](/#contact) — I offer beginner-friendly training and consulting.*
+*Tracking authorizations in your software? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

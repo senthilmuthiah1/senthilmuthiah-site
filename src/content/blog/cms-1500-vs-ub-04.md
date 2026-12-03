@@ -151,4 +151,4 @@ Test yourself — which form?
 - [What Is the Medical Billing Process?](/blog/medical-billing-process/) — the six steps (previous post)
 - **Next:** [Types of US health insurance](/blog/types-of-health-insurance/) — HMO, PPO, Medicare, Medicaid and more
 
-*Want to learn medical billing and EDI properly, from the basics? Or building claims into your own software? [Get in touch](/#contact) — I offer beginner-friendly training and consulting.*
+*Building 837P or 837I claims into your own software? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

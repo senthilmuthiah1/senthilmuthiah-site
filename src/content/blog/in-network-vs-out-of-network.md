@@ -173,4 +173,4 @@ The insurer's online **provider directory** helps, but directories aren't always
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [Downcoding and Bundling](/blog/downcoding-and-bundling/)
 
-*Network rules, billing rules and patient protections all need to be set up correctly in a billing system. Need help with yours, or training for your team? [Get in touch](/#contact).*
+*Network rules, billing rules and patient protections all need to be set up correctly in a billing system. Need help with yours? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

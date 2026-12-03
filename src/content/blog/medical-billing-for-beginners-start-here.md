@@ -13,8 +13,8 @@ faq:
     a: "In the order listed on this page. The first part covers insurance and the patient's visit, then claims, then payments, and finally the wider picture of compliance and health IT."
   - q: "Is this series useful for software developers?"
     a: "Yes. Developers building EMR, PMS or billing software often lack the business background. The series explains the workflow behind every screen and file, and the EDI lesson shows what real claim data looks like."
-  - q: "Is there training beyond the blog?"
-    a: "Yes. I offer beginner-friendly training in medical billing and X12 EDI for individuals and teams. Use the contact link on this site to ask about it."
+  - q: "Do you offer consulting?"
+    a: "Yes. I consult for healthcare software companies, billing companies and in-house teams on billing systems and X12 EDI — 837, 835, 270/271 and clearinghouse integration. Use the contact link on this site to ask about it."
 ---
 
 *Welcome! This is a free, beginner-friendly course in US medical billing. No healthcare background needed.*
@@ -82,7 +82,7 @@ Start at lesson 1, and go at your own pace.
 ## Want more?
 
 - My **older articles** — including detailed X12 EDI examples — are still on my original blog, [emrpms.blogspot.com](https://emrpms.blogspot.com/).
-- I offer **training** in medical billing and X12 EDI, for individuals and teams.
+- I offer **consulting** on billing systems and X12 EDI — 837, 835, 270/271 and clearinghouse integration.
 - I built **[eClaimPilot](https://eclaimpilot.com/)**, an RCM platform for medical billing companies — ready to use today. [Book a demo](https://calendar.app.google/HnHyBBLnUB5Htd9H7).
 
-*Questions about any lesson, or interested in training? [Get in touch](/#contact).*
+*Questions about any lesson, or need help with billing software or EDI? [Get in touch](/#contact).*

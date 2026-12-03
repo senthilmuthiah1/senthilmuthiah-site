@@ -196,4 +196,4 @@ Only line 2 needs work. Line 1 is finished.
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [Corrected Claims: How to Fix a Processed Claim](/blog/corrected-claims/)
 
-*Turning rejection and denial reports into clear work lists is one of the most valuable things a billing system can do. Need help with yours, or training for your team? [Get in touch](/#contact).*
+*Turning rejection and denial reports into clear work lists is one of the most valuable things a billing system can do. Need help with yours? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

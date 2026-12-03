@@ -152,4 +152,4 @@ Many patients have **two or even three** insurances — for example, Medicare pl
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [Medicare vs Medicaid](/blog/medicare-vs-medicaid/) — Parts A, B, C and D, and patients with both
 
-*Starting a career in US medical billing, or building insurance rules into your software? [Get in touch](/#contact) — I offer beginner-friendly training and consulting.*
+*Building insurance and payer rules into your software? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

@@ -114,4 +114,4 @@ The card may also show the plan type (HMO, PPO and so on), the effective date, a
 - Then: [CMS-1500 vs UB-04](/blog/cms-1500-vs-ub-04/) — the two claim forms
 - Then: [Types of US health insurance](/blog/types-of-health-insurance/) — HMO, PPO, Medicare, Medicaid and more
 
-*Starting a career in US medical billing, or training a new team? [Get in touch](/#contact) — I offer beginner-friendly training and consulting.*
+*Building or improving billing software for US healthcare? [Get in touch](/#contact) — I consult on billing systems and X12 EDI.*

@@ -169,7 +169,7 @@ The user rarely sees the raw files — but when something goes wrong, someone wh
 | **Acknowledgement** | A reply confirming receipt — TA1, 999 or 277CA |
 | **ERA** | Electronic remittance advice — the 835 |
 
-<!-- Senthil: optional — add a short real story, e.g. a 999 "Accepted" that hid rejected claims in the 277CA, or a one-character error that rejected a whole batch. Link to your EDI training or EDI library if you like. -->
+<!-- Senthil: optional — add a short real story, e.g. a 999 "Accepted" that hid rejected claims in the 277CA, or a one-character error that rejected a whole batch. Link to your EDI consulting or EDI library if you like. -->
 
 ## Next in this series
 

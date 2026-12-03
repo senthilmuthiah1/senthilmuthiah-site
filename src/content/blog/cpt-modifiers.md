@@ -166,4 +166,4 @@ A code can have **more than one modifier**. The claim form has room for up to **
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [Prior Authorization, Referrals and Pre-Certification](/blog/prior-authorization-and-referrals/)
 
-*Modifier rules are one of the biggest sources of denials — and one of the best places for billing software to help. Need claim checks built into your system, or training for your team? [Get in touch](/#contact).*
+*Modifier rules are one of the biggest sources of denials — and one of the best places for billing software to help. Need claim checks built into your system? [Get in touch](/#contact).*

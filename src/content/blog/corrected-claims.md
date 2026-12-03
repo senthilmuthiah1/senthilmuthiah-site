@@ -174,4 +174,4 @@ If the claim was **correct** and the insurer denied it anyway, **don't** send a 
 - **Start of the series:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [The Claim Life Cycle](/blog/claim-life-cycle/) — a claim's whole journey, from both sides
 
-*Corrections, voids and resubmissions are where billing software either saves time or creates chaos. Need help getting yours right, or training for your team? [Get in touch](/#contact).*
+*Corrections, voids and resubmissions are where billing software either saves time or creates chaos. Need help getting yours right? [Get in touch](/#contact).*

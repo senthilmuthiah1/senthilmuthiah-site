@@ -143,4 +143,4 @@ The two systems must share information. If the PMS has a wrong insurance or the 
 - **Previous:** [US Health Insurance Basics](/blog/health-insurance-basics/)
 - **Next:** [What Is the Medical Billing Process?](/blog/medical-billing-process/) — the billing steps in detail
 
-*Building or improving a PMS, EHR or billing system? I've designed all three. [Get in touch](/#contact) — I offer consulting and beginner-friendly training.*
+*Building or improving a PMS, EHR or billing system? I've designed all three. [Get in touch](/#contact) — I offer consulting.*
