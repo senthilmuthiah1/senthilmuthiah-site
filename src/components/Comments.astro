@@ -1,0 +1,118 @@
+---
+// Comments under a blog post. Data lives in Cloudflare D1 via /api/comments.
+import { SITE, COMMENTS } from '../site.config.js';
+const { slug, title } = Astro.props;
+---
+<section class="comments" id="comments" aria-labelledby="comments-title" data-post={slug} data-title={title} data-author={SITE.name}>
+  <h2 id="comments-title">Comments</h2>
+  <p class="phi-note">{COMMENTS.phiNote}</p>
+  <div class="comment-list" aria-live="polite"><p class="comment-empty">Loading comments…</p></div>
+
+  <form class="comment-form" novalidate>
+    <h3>Leave a comment</h3>
+    <div class="comment-row">
+      <label>Name <input name="name" maxlength="60" required autocomplete="name" /></label>
+      <label>Email <span class="opt">(optional, never shown)</span> <input name="email" type="email" maxlength="120" autocomplete="email" /></label>
+    </div>
+    <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off" /></label>
+    <label>Comment <textarea name="body" rows="5" maxlength="3000" required></textarea></label>
+    <button type="submit" class="ask-btn">Post comment</button>
+    <p class="comment-status" role="status"></p>
+  </form>
+</section>
+
+<script>
+  const root = document.querySelector('section.comments');
+  if (root) {
+    const post = root.dataset.post;
+    const list = root.querySelector('.comment-list');
+    const form = root.querySelector('form');
+    const status = root.querySelector('.comment-status');
+    const opened = Date.now();
+
+    const fmt = (iso) => new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+
+    function el(tag, cls, text) {
+      const e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text != null) e.textContent = text;
+      return e;
+    }
+
+    function renderOne(c) {
+      const item = el('article', 'comment' + (c.is_author ? ' by-author' : ''));
+      const meta = el('p', 'comment-meta');
+      meta.append(el('strong', null, c.name));
+      if (c.is_author) meta.append(' ', el('span', 'author-badge', 'Author'));
+      meta.append(' · ', el('time', null, fmt(c.created_at)));
+      item.append(meta, el('p', 'comment-body', c.body));
+      return item;
+    }
+
+    function render(comments) {
+      list.textContent = '';
+      if (!comments.length) {
+        list.append(el('p', 'comment-empty', 'No comments yet. Questions are welcome.'));
+        return;
+      }
+      const replies = {};
+      comments.filter((c) => c.parent_id).forEach((c) => (replies[c.parent_id] ||= []).push(c));
+      comments.filter((c) => !c.parent_id).forEach((c) => {
+        const item = renderOne(c);
+        (replies[c.id] || []).forEach((r) => {
+          const r1 = renderOne(r);
+          r1.classList.add('reply');
+          item.append(r1);
+        });
+        list.append(item);
+      });
+    }
+
+    fetch(`/api/comments?post=${encodeURIComponent(post)}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((d) => render(d.comments || []))
+      .catch(() => {
+        list.textContent = '';
+        list.append(el('p', 'comment-empty', 'Comments could not be loaded right now.'));
+      });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = new FormData(form);
+      const button = form.querySelector('button');
+      status.textContent = '';
+      status.className = 'comment-status';
+      if (!String(f.get('name')).trim() || String(f.get('body')).trim().length < 3) {
+        status.textContent = 'Please enter your name and a comment.';
+        status.classList.add('error');
+        return;
+      }
+      button.disabled = true;
+      try {
+        const res = await fetch('/api/comments', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            post,
+            title: root.dataset.title,
+            name: f.get('name'),
+            email: f.get('email'),
+            body: f.get('body'),
+            website: f.get('website'),
+            elapsed: Date.now() - opened,
+          }),
+        });
+        const d = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(d.error || 'Something went wrong. Please try again.');
+        form.reset();
+        status.textContent = `Thanks! Your comment will appear after ${root.dataset.author} reviews it.`;
+        status.classList.add('ok');
+      } catch (err) {
+        status.textContent = err.message;
+        status.classList.add('error');
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+</script>

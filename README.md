@@ -72,6 +72,23 @@ Commit and push — Cloudflare publishes it automatically.
 ### 5. Shut down AWS
 Only after the new site is live on the domain. See the plan document for the full checklist.
 
+### 6. Blog comments (one-time)
+Comments are stored in your own Cloudflare D1 database. New comments stay hidden until you approve them.
+
+1. Cloudflare dashboard → Storage & Databases → **D1** → Create database → name it `blog-comments`. (The table is created automatically on first use.)
+2. Pages project → Settings → **Bindings** → Add → D1 database → Variable name **`DB`** → choose `blog-comments`. Do this for **Production** (and Preview if you test there).
+3. Pages project → Settings → **Variables and secrets** → add:
+   - `ADMIN_PASSWORD` (secret) — password for the moderation page
+   - `NOTIFY_EMAIL` — `vbsenthilinnet@gmail.com`
+   - `RESEND_API_KEY` (secret, optional) — for email alerts. Sign up free at resend.com **with the same email as `NOTIFY_EMAIL`**, then API Keys → Create. No domain setup needed.
+4. Redeploy (Deployments → latest → Retry deployment).
+
+**Moderate:** open `https://senthilmuthiah.com/api/comments/admin` (any username + your `ADMIN_PASSWORD`). Approve, delete, or reply — replying also approves the comment and shows your answer with an "Author" badge.
+
+**Turn off:** set `COMMENTS.enabled = false` in `src/site.config.js`.
+
+**Test on your PC** (with the API): `npm run build`, then `npx wrangler pages dev dist --d1 DB=local-comments --binding ADMIN_PASSWORD=test123`. With plain `npm run dev` the page works but comments show "could not be loaded".
+
 ## Folder guide
 
 | Path | What it is |
@@ -83,4 +100,6 @@ Only after the new site is live on the domain. See the plan document for the ful
 | `src/styles/global.css` | Colours, fonts, layout |
 | `public/admin/` | Online editor (Decap CMS) |
 | `public/images/` | Photo and post images |
-| `functions/api/` | GitHub login helper for the editor |
+| `functions/api/auth.js`, `callback.js` | GitHub login helper for the editor |
+| `functions/api/comments/` | Comments API and moderation page |
+| `src/components/Comments.astro` | Comment list and form under each post |

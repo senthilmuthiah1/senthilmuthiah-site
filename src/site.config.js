@@ -28,3 +28,15 @@ export const PRODUCT = {
     "I built eClaimPilot, an RCM platform for medical billing companies — and it's ready to use today. If the problems in this post sound familiar,",
   blogFooterLink: "book a demo.",
 };
+
+// "Ask me" box + public comments under every blog post.
+export const COMMENTS = {
+  // Public comments, stored in your own Cloudflare D1 database. Set to false to hide them.
+  // Moderate at https://senthilmuthiah.com/api/comments/admin
+  enabled: true,
+  askTitle: 'Stuck on this at work?',
+  askText:
+    'Send me your question — a rejected claim, an odd 835, a payer that behaves differently. I reply to every message myself.',
+  phiNote:
+    'Please do not post patient names, member IDs, dates of birth or real claim data. Use dummy values. Comments are reviewed before they appear.',
+};

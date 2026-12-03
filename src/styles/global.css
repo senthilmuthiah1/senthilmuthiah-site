@@ -252,3 +252,52 @@ h1, h2, h3 { margin: 0; }
   color: var(--muted); font-size: 16px;
 }
 .post-promo a { color: var(--accent); font-weight: 700; }
+
+/* "Ask me" box under each post */
+.ask-box {
+  max-width: 42rem; margin: 48px auto 24px; padding: 28px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+}
+.ask-box h2 { margin: 0 0 8px; font-size: 22px; }
+.ask-box p { margin: 0 0 16px; color: var(--muted); }
+.ask-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 !important; }
+.ask-btn {
+  display: inline-block; padding: 10px 18px; border-radius: 999px;
+  background: var(--accent); color: #fff; font-weight: 700; text-decoration: none;
+}
+.ask-btn:hover { background: var(--accent-dark); }
+.ask-btn-ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.ask-btn-ghost:hover { background: var(--accent); color: #fff; }
+
+/* Comments */
+.comments { max-width: 42rem; margin: 0 auto 32px; }
+.comments h2 { font-size: 22px; margin: 0 0 8px; }
+.comments h3 { font-size: 18px; margin: 0 0 12px; }
+.comment { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 0 0 12px; }
+.comment.reply { margin: 12px 0 0 20px; border-left: 3px solid var(--accent); }
+.comment.by-author { background: #F2F6FD; }
+.comment-meta { margin: 0 0 6px; font-size: 14px; color: var(--muted); }
+.comment-meta strong { color: var(--ink); }
+.comment-body { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.author-badge { background: var(--accent); color: #fff; border-radius: 999px; padding: 1px 8px; font-size: 12px; font-weight: 700; }
+.comment-empty { color: var(--muted); }
+.comment-form { margin-top: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+.comment-form label { display: block; margin-bottom: 14px; font-weight: 600; font-size: 15px; }
+.comment-form .opt { font-weight: 400; color: var(--muted); }
+.comment-form input, .comment-form textarea {
+  display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 10px; font: inherit; font-weight: 400; background: var(--ground);
+}
+.comment-form input:focus, .comment-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; background: #fff; }
+.comment-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 600px) { .comment-row { grid-template-columns: 1fr; gap: 0; } }
+.comment-form button { border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.comment-form button:disabled { opacity: .6; cursor: wait; }
+.comment-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.comment-status { margin: 12px 0 0; font-size: 15px; }
+.comment-status.ok { color: #1E7A3C; }
+.comment-status.error { color: #B3261E; }
+.phi-note {
+  margin: 0 0 16px; padding: 12px 16px; border-radius: 10px;
+  background: #FFF6E5; border: 1px solid #F0D9A8; color: #6B4E12; font-size: 15px;
+}

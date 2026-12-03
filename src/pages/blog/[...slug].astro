@@ -1,7 +1,8 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { SITE, PRODUCT } from '../../site.config.js';
+import Comments from '../../components/Comments.astro';
+import { SITE, PRODUCT, COMMENTS } from '../../site.config.js';
 import { getPublishedPosts, formatDate, tagSlug } from '../../lib/posts.js';
 
 export async function getStaticPaths() {
@@ -71,6 +72,14 @@ const faqLd = post.data.faq.length ? {
         ))}
       </section>
     )}
+    <aside class="ask-box" aria-labelledby="ask-title">
+      <h2 id="ask-title">{COMMENTS.askTitle}</h2>
+      <p>{COMMENTS.askText}</p>
+      <p class="ask-actions">
+        <a class="ask-btn" href={`mailto:${SITE.email}?subject=${encodeURIComponent(`Question — ${post.data.title}`)}`}>Email me your question</a>
+        {PRODUCT.demo && <a class="ask-btn ask-btn-ghost" href={PRODUCT.demo} target="_blank" rel="noopener">Book a 30-min call</a>}
+      </p>
+    </aside>
     <aside class="post-promo">
       {PRODUCT.blogFooter} <a href={PRODUCT.demo || `mailto:${SITE.email}?subject=${encodeURIComponent(`${PRODUCT.name} — ${post.data.title}`)}`} target={PRODUCT.demo ? '_blank' : undefined} rel={PRODUCT.demo ? 'noopener' : undefined}>{PRODUCT.blogFooterLink}</a>
       {PRODUCT.url && <> <a href={PRODUCT.url} target="_blank" rel="noopener">See {PRODUCT.name} →</a></>}
@@ -88,6 +97,7 @@ const faqLd = post.data.faq.length ? {
         </p>
       </div>
     </aside>
+    {COMMENTS.enabled && <Comments slug={post.id} title={post.data.title} />}
     <footer class="post-foot">
       <a href="/blog/">All posts</a>
       <a href={`mailto:${SITE.email}?subject=${encodeURIComponent(post.data.title)}`}>Questions? Email me</a>
